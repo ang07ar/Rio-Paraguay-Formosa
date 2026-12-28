@@ -15,7 +15,7 @@ main{flex:1;position:relative}iframe{position:absolute;inset:0;width:100%;height
 <nav aria-label="Secciones"><a href="#pronostico">Pronóstico</a><a href="#niveles">Mapa de la ciudad</a></nav></div></header>
 <main><iframe id="f-pronostico" data-src="pronostico.html" title="Pronóstico de alturas" hidden></iframe><iframe id="f-niveles" data-src="niveles.html" title="Mapa de niveles de la ciudad" hidden></iframe></main>
 <script>{
-const X={"momento": "2026-12-27T15:00:00-03:00", "altura": 10.24},$=i=>document.getElementById(i),q=new Date(X.momento);
+const X={"momento": "2026-12-28T12:00:00-03:00", "altura": 10.35},$=i=>document.getElementById(i),q=new Date(X.momento);
 $('alt').textContent=X.altura.toFixed(2).replace('.',',');$('cu').textContent='('+q.toLocaleString('es-AR',{timeZone:'America/Argentina/Cordoba',day:'numeric',month:'numeric',hour:'numeric',minute:'2-digit',hour12:false})+')';
 const edad=()=>{const d=Math.floor((Date.now()-q)/864e5);$('viejo').hidden=d<2;$('viejo').textContent=`Atención: el último dato es de hace ${d} días. No lo tomes como la situación actual.`};edad();setInterval(edad,6e5);
 const tema=f=>{try{const v=document.documentElement.dataset.theme,h=f.contentDocument.documentElement;v?h.dataset.theme=v:delete h.dataset.theme}catch{}};
